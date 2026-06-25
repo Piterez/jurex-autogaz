@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://piterez.github.io/jurex-autogaz/sitemap.xml
+
+# Crawl-delay for polite crawling
+Crawl-delay: 10
